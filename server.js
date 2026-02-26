@@ -6,6 +6,7 @@ const connectDB = require('./config/db');
 // Import Routes
 const healthRoutes = require('./routes/healthRoutes');
 const authRoutes = require('./routes/authRoutes');
+const skillRoutes = require('./routes/skillRoutes');
 const app = express();
 
 // Connect DB
@@ -18,6 +19,7 @@ app.use(cors());
 //  implement the said Routes
 app.use('/api/health', healthRoutes);
 app.use('/api/auth', authRoutes);
+app.use('/api/skills', skillRoutes);
 
 // Base Route
 app.get('/', (req, res) => {
